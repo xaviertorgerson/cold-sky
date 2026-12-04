@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "project": "Cold Sky",
+    "rev": "E",
+    "date": "2026-12-04",
+    "status": "Concept design. Nothing here is flight-qualified."
+  },
+  "ref": {
+    "_note": "CS-200 reference satellite: one Kyber Galaxy class computer. Body frame: +Y to the Sun, array wings along X, radiator wings along Z.",
+    "altitude_km": 550,
+    "ltan_h": 18.0,
+    "life_years": 7,
+    "compute_kw": 187,
+    "housekeeping_kw": {
+      "Power conversion loss": 5,
+      "Coolant pumps": 3,
+      "Avionics and laser links": 3,
+      "Thrusters, averaged": 2
+    },
+    "array_w_m2": 250,
+    "array_eol_fraction": 0.8,
+    "array_temp_c": 52,
+    "array_reflect": 0.1,
+    "array_height_m": 11.0,
+    "bus_m": 3.0,
+    "coolant_in_c": 45,
+    "coolant_out_c": 60,
+    "surface_drop_k": 4,
+    "coolant_cp_kj": 3.9,
+    "loops": 2,
+    "eps_new": 0.9,
+    "eps_aged": 0.87,
+    "alpha_new": 0.15,
+    "alpha_aged": 0.3,
+    "fin_eff": 0.92,
+    "view": 0.95,
+    "earth_ir_mean": 237,
+    "earth_ir_hot": 260,
+    "albedo": 0.3,
+    "pointing_deg": 2.0,
+    "pipes_lost": 0.03,
+    "margin": 0.1,
+    "radiator_width_m": 6.0,
+    "edge_thickness_m": 0.025,
+    "array_scatter_view": 0.07,
+    "thermal_mass_mj_k": 1.4,
+    "idle_kw": 15,
+    "bypass_min_inlet_c": 20,
+    "heat_pipe_pitch_m": 0.1,
+    "heat_pipe_len_m": 3.0,
+    "drag_cd": 2.2,
+    "thruster_isp_s": 1800,
+    "builds": {
+      "Proven parts": {
+        "array_w_kg": 100,
+        "radiator_kg_m2": 5.0,
+        "computer_kg": 900,
+        "bus_other_kg": 920
+      },
+      "Design": {
+        "array_w_kg": 250,
+        "radiator_kg_m2": 3.0,
+        "computer_kg": 900,
+        "bus_other_kg": 830
+      },
+      "Stretch": {
+        "array_w_kg": 400,
+        "radiator_kg_m2": 2.4,
+        "computer_kg": 600,
+        "bus_other_kg": 670
+      }
+    },
+    "bus_other_detail": {
+      "Coolant loops, pumps, cold plates": 150,
+      "Structure, avionics, power electronics, links": 480,
+      "Keep-alive battery": 80,
+      "Thrusters and propellant": 120
+    },
+    "mass_margin": 0.1,
+    "panel_options": {
+      "_note": "Radiating sheet + heat pipes + coating on both faces + overhead (headers, hinges, booms). Estimates.",
+      "Proven: honeycomb panel": {
+        "k": 167,
+        "t_mm": 0.5,
+        "rho": 2700,
+        "coat_kg_m2": 0.3,
+        "pipe_kg_m": 0.2,
+        "saddle_m": 0.02,
+        "overhead": 1.3,
+        "target": 5.0
+      },
+      "Design: thin aluminium fin": {
+        "k": 209,
+        "t_mm": 0.3,
+        "rho": 2700,
+        "coat_kg_m2": 0.3,
+        "pipe_kg_m": 0.1,
+        "saddle_m": 0.02,
+        "overhead": 0.6,
+        "target": 3.0
+      },
+      "Stretch: graphite fin": {
+        "k": 1000,
+        "t_mm": 0.12,
+        "rho": 2100,
+        "coat_kg_m2": 0.11,
+        "pipe_kg_m": 0.12,
+        "saddle_m": 0.02,
+        "overhead": 0.9,
+        "target": 2.4
+      }
+    },
+    "hot": {
+      "_note": "Hot-chip variant: assumes the space computer accepts 65 C coolant (unconfirmed). Flown edge-on to Earth.",
+      "coolant_in_c": 65
+    },
+    "demo": {
+      "compute_kw": 5.0,
+      "housekeeping_kw": 0.6
+    }
+  },
+  "econ": {
+    "_note": "Ground: Morgan Stanley off-rack cost midpoint; Epoch AI facility life and running cost.",
+    "ground_off_rack_per_kw": 17500,
+    "ground_off_rack_range": [
+      16000,
+      19000
+    ],
+    "facility_life_years": 14,
+    "ground_running_per_kw_yr": 900,
+    "rack_price_usd": 5890000.0,
+    "idle_penalty": 0.05,
+    "build_today_per_kg": 1000,
+    "launch_today_per_kg": [
+      600,
+      900
+    ],
+    "build_target_per_kg": 450,
+    "starship_contract_usd": 90000000.0,
+    "starship_payload_t": [
+      100,
+      150
+    ],
+    "falcon9_usd": 74000000.0,
+    "falcon9_payload_t": 22,
+    "fleet_sats": 4000,
+    "colossus2_mw": 1246,
+    "colossus2_cost_usd": 47200000000.0,
+    "learning_rate": 0.85,
+    "learning_anchor_units": 2000,
+    "starlink_per_year": 3640,
+    "launch_rates": [
+      52,
+      150
+    ],
+    "gw": 1.0
+  },
+  "forward": {
+    "_note": "Scenario knots (year, value). Log-linear between knots, flat outside. These are scenarios, not forecasts.",
+    "years": [
+      2027,
+      2040
+    ],
+    "launch_per_kg": {
+      "Contract price holds": [
+        [
+          2027,
+          750
+        ],
+        [
+          2031,
+          750
+        ],
+        [
+          2040,
+          400
+        ]
+      ],
+      "Learning curve": [
+        [
+          2027,
+          750
+        ],
+        [
+          2035,
+          200
+        ],
+        [
+          2040,
+          130
+        ]
+      ],
+      "SpaceX goal": [
+        [
+          2027,
+          600
+        ],
+        [
+          2029,
+          265
+        ],
+        [
+          2033,
+          130
+        ],
+        [
+          2040,
+          100
+        ]
+      ]
+    },
+    "build_per_kg": {
+      "Slow": [
+        [
+          2027,
+          1000
+        ],
+        [
+          2040,
+          650
+        ]
+      ],
+      "Starlink-like": [
+        [
+          2027,
+          1000
+        ],
+        [
+          2031,
+          450
+        ],
+        [
+          2040,
+          320
+        ]
+      ]
+    },
+    "kg_per_kw": {
+      "Design mass": [
+        [
+          2027,
+          21.9
+        ],
+        [
+          2040,
+          21.9
+        ]
+      ],
+      "Improving": [
+        [
+          2027,
+          21.9
+        ],
+        [
+          2034,
+          15.8
+        ],
+        [
+          2040,
+          13.3
+        ]
+      ]
+    },
+    "ground_off_rack": {
+      "Flat": [
+        [
+          2027,
+          17500
+        ],
+        [
+          2040,
+          17500
+        ]
+      ],
+      "Up 5% a year": [
+        [
+          2027,
+          17500
+        ],
+        [
+          2040,
+          33000
+        ]
+      ],
+      "Up 10% a year": [
+        [
+          2027,
+          17500
+        ],
+        [
+          2040,
+          60400
+        ]
+      ]
+    },
+    "noncompute_fraction": 0.78
+  },
+  "pf": {
+    "_note": "CS-P16 pathfinder: 16U CubeSat. +Y to the Sun, solar wings along X, payload fin swings out behind the bus.",
+    "altitude_km": 525,
+    "life_years": 2,
+    "orbits": {
+      "Mid-morning rideshare": 22.5,
+      "Dawn-dusk rideshare": 18.0
+    },
+    "body_mm": [
+      226.3,
+      226.3,
+      454.0
+    ],
+    "rail_mm": 8.5,
+    "panels": 5,
+    "panel_mm": [
+      205.0,
+      438.0
+    ],
+    "cells_per_panel": 30,
+    "cell_w": 1.069,
+    "cell_area_cm2": 26.62,
+    "hot_derate": 0.91,
+    "string_losses": 0.95,
+    "eol_fraction": 0.97,
+    "pointing_loss": 0.99,
+    "bus_w": 18,
+    "modes_w": {
+      "Idle": 15,
+      "Design flux": 55,
+      "Full power": 70,
+      "Stress": 100
+    },
+    "keepwarm_w": 30,
+    "dcdc_eff": 0.9,
+    "battery_wh": 160,
+    "battery_eff": 0.9,
+    "fin_mm": [
+      209.0,
+      430.0,
+      3.0
+    ],
+    "fin_k": 167,
+    "fin_rho": 2700,
+    "fin_cp": 896,
+    "fin_eps": 0.88,
+    "fin_alpha": 0.2,
+    "module_mm": [
+      87.0,
+      100.0
+    ],
+    "module_centres_z_mm": [
+      107.5,
+      322.5
+    ],
+    "extra_heat_capacity_j_k": 700,
+    "interface_k_per_w": 0.15,
+    "wing_back_eps": 0.8,
+    "wing_temp_c": 65,
+    "closeout_eps": 0.05,
+    "closeout_diffuse": 0.3,
+    "earth_ir": {
+      "cold": 220,
+      "mean": 237,
+      "hot": 260
+    },
+    "albedo": 0.3,
+    "root_limit_c": 45,
+    "ttp_limit_c": 85,
+    "mass_margin": 0.2,
+    "drag_cd": 2.2
+  }
+}

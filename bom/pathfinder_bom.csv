@@ -1,0 +1,45 @@
+id,group,item,qty,make_buy,candidate,mass_g,unit_usd,basis,lead_weeks,cad,process,notes
+S-01,Structure,Corner rail,4,make,Aluminium 7075-T7351 bar,180,450,estimate,4,rail,"CNC mill; hard anodise the two sliding faces; Ra 1.6 um or better",Sliding surfaces for the deployer. Tolerance on the 226.3 mm rail spacing is +/-0.1 mm.
+S-02,Structure,End frame,2,make,Aluminium 7075-T7351 plate 6 mm,395,600,estimate,4,end_frame,"CNC mill; chromate conversion coat",Carries the separation switches and the deployer spring contact pads.
+S-03,Structure,Side shear panel,2,make,Aluminium 6061-T6 sheet 1.5 mm,185,350,estimate,3,side_panel,"Waterjet or CNC; chromate conversion coat",The stowed solar wings fold flat against these.
+S-04,Structure,Sun-side panel,1,make,Aluminium 6061-T6 sheet 1.5 mm,370,350,estimate,3,sun_panel,"Waterjet or CNC; chromate conversion coat",Backs the fixed solar panel.
+S-05,Structure,Closeout panel,1,make,Aluminium 6061-T6 sheet 1.0 mm,245,300,estimate,3,closeout,"Waterjet; chromate conversion coat; blanket bonded on",Closes the bus behind the fin. Outer blanket layer is aluminised film facing out.
+S-06,Structure,Avionics shelf,3,make,Aluminium 6061-T6 plate 3 mm,230,250,estimate,3,shelf,"CNC mill; chromate conversion coat",Card stack on shelf 1; battery on shelf 2; attitude control on shelf 3.
+S-07,Structure,Fastener kit,1,buy,A2-70 and titanium M2.5/M3 with locking inserts,250,600,estimate,2,,,Every fastener gets a locking feature and a torque record.
+S-08,Structure,Separation switches and pull pin,1,buy,Two plunger switches plus remove-before-flight pin,20,150,estimate,2,,,Two switches in series keep the satellite dead inside the deployer.
+F-01,Payload fin,Fin plate,1,make,Aluminium 6061-T6 plate 3 mm,730,900,estimate,4,fin_plate,"CNC mill; chromate conversion coat; white coating on both faces",The radiator. 209 x 438 x 3 mm. Flatness 0.2 mm under the module pads.
+F-01b,Payload fin,White coating on the fin and lids,1,buy,AZ-93 class inorganic white paint applied by the coating house,60,3500,estimate,6,,"Spray by qualified applicator; witness coupons from the same batch",Absorptance 0.15 +/-0.02 and emittance 0.91 +/-0.02 at 5 mil thickness.
+F-02,Payload fin,Compute module,2,buy,NVIDIA Jetson AGX Orin Industrial 900-13701-0080-000,300,2349,published,24,jetson,,15 to 75 W each. Rated -40 to 85 C at the thermal transfer plate. Mass is an estimate.
+F-03,Payload fin,Carrier board,2,buy,Compact carrier for AGX Orin or a custom board,150,1100,estimate,8,carrier,,Brings out power and Ethernet only. Conformal coat before flight.
+F-04,Payload fin,Module lid,2,make,Aluminium 6061-T6 3 mm,215,400,estimate,3,lid,"CNC mill; chromate conversion coat; white coating outside",Radiation shield and radiating surface in one part.
+F-05,Payload fin,Thermal interface pad,2,buy,Graphite or gap-filler sheet 87 x 100 mm,10,40,estimate,1,,,Between the module's thermal transfer plate and the fin.
+F-06,Payload fin,Fin hinge,2,make,7075 leaves and titanium pin with torsion spring and latch,60,700,estimate,5,fin_hinge,"CNC mill; dry-film lubricant on the pin",Opens the fin 90 degrees and latches it.
+F-07,Payload fin,Fin hold-down and release,2,make,Burn-wire release with redundant heaters,25,300,estimate,4,hdrm,"CNC bracket; hand-tied cord; resistance check",Cuts a cord with a hot wire. No pyrotechnics.
+F-08,Payload fin,Hinge flex harness,1,buy,Flex-rigid circuit for power and Ethernet and sensors,60,1200,estimate,6,,,Rated for the single 90 degree deployment plus 50 ground cycles.
+F-09,Payload fin,Temperature sensors,16,buy,PT1000 thin-film RTD,2,25,estimate,1,,,Twelve on the fin and four on the modules.
+F-10,Payload fin,Power monitor and load switch board,1,make,Custom board with current-limiting switches,40,600,estimate,6,,,Measures payload power to 1% and cuts a module that latches up.
+F-11,Payload fin,Coating coupons,3,make,White and black and bare samples on isolators,15,250,estimate,4,coupon,"Same batch and same spray run as the fin",Track how the coating ages. One faces the Sun.
+F-12,Payload fin,Survival heater,2,buy,Polyimide foil heater 10 W,10,60,estimate,2,,,Keeps the modules above -30 C if the payload is off.
+P-01,Power,Deployable solar panel,4,buy,Triple-junction cells on a 205 x 438 mm substrate,430,17000,estimate,20,solar_panel,,30 cells each. Quote required.
+P-02,Power,Body solar panel,1,buy,Same cell layout fixed to the Sun-side panel,400,15000,estimate,20,solar_panel_body,,Quote required.
+P-03,Power,Panel hinge,8,make,Spring hinge with end stop,25,250,estimate,5,panel_hinge,"CNC mill; dry-film lubricant",Usually supplied with a bought array.
+P-04,Power,Wing hold-down and release,2,make,Burn-wire release,30,400,estimate,4,hdrm,,One per wing.
+P-05,Power,Power conditioning and distribution,1,buy,150 W class unit with peak-power tracking,350,25000,estimate,16,eps,,Quote required.
+P-06,Power,Battery pack,1,buy,160 Wh lithium-ion with heater and protection,1250,18000,estimate,16,battery,,Quote required. Shipped at 30% charge.
+P-07,Power,Payload converter,2,buy,12 V 8 A point-of-load converter,60,300,estimate,4,,,One per compute module.
+A-01,Avionics,Flight computer,1,buy,CubeSat on-board computer with watchdog,130,9000,estimate,12,obc,,Quote required.
+A-02,Avionics,Navigation receiver and antenna,1,buy,GNSS receiver with patch antenna,110,8000,estimate,12,gnss,,Quote required.
+A-03,Avionics,Ethernet switch,1,buy,Five-port industrial switch module,30,200,estimate,2,,,Links both compute modules to the flight computer.
+C-01,Attitude control,Reaction wheel,4,buy,NanoAvionics RW0 class,140,4500,published,16,wheel,,Listed from EUR 4100 each with a minimum order of four. Mass is an estimate.
+C-02,Attitude control,Star tracker,1,buy,Nanosatellite star tracker with baffle,250,35000,estimate,20,star_tracker,,Quote required.
+C-03,Attitude control,Magnetorquer,3,buy,Torque rod about 0.5 A m2,120,1500,estimate,10,torquer,,Detumbles the satellite and unloads the wheels.
+C-04,Attitude control,Sun sensors,1,buy,Six coarse and one fine,65,4100,estimate,10,,,Find the Sun before the star tracker is trusted.
+C-05,Attitude control,Rate sensor and magnetometer,1,buy,MEMS unit,30,1000,estimate,4,,,
+C-06,Attitude control,Attitude control computer and software,1,buy,Board with licensed control software,100,20000,estimate,16,,,Or write it yourself and test longer.
+R-01,Communications,UHF transceiver,1,buy,CubeSat UHF transceiver,95,9000,estimate,12,uhf_radio,,Command and telemetry. Quote required.
+R-02,Communications,UHF antenna,1,buy,EnduroSat UHF Antenna III,100,7800,published,8,uhf_antenna,,Listed at USD 4700 to 7800.
+R-03,Communications,S-band transmitter,1,buy,EnduroSat S-Band Transmitter,250,14800,published,8,sband_tx,,Listed at USD 14800.
+R-04,Communications,S-band patch antenna,1,buy,EnduroSat S-Band Antenna,65,3800,published,8,sband_patch,,Listed at USD 3800.
+T-01,Thermal,Blankets,1,buy,Multi-layer insulation tailored to the bus,150,4000,estimate,8,,,Outer layer behind the fin is aluminised side out.
+H-01,Harness,Wiring harness,1,make,Crimped and laced with space-rated connectors,450,5000,estimate,6,,,Built on a full-size wiring board.
+H-02,Harness,Balance mass,1,make,Tungsten or steel,100,200,estimate,2,,,Trims the centre of mass to within 20 mm of centre.

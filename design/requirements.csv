@@ -1,0 +1,31 @@
+id,tier,text,verify,evidence
+R-01,ref,"Deliver 187 kW to the computer whenever the satellite is in sunlight, through year 7.",Analysis,sim: power_life
+R-02,ref,"Hold coolant at or below 45 °C into the computer and 60 °C out at full load.",Analysis and test,sim: ref_design
+R-03,ref,"Fly a 550 km dawn-dusk sun-synchronous orbit with at least 95% of the year in sunlight.",Analysis,sim: orbit
+R-04,ref,"Solar array: 250 kW when new, 200 kW at year 7.",Test,supplier data
+R-05,ref,"Radiator: 330 m2 with both faces radiating. At year 7 the coating emits at least 0.87 and absorbs no more than 0.30 of sunlight.",Test,coupon ageing test
+R-06,ref,"Size the radiator for the worst sustained case at year 7, then add 10% area.",Analysis,sim: bridge
+R-07,ref,"Two independent coolant loops. Either loop carries half the load alone.",Test,loop test
+R-08,ref,"Losing any one heat pipe, pump or power string costs no more than 5% of compute.",Analysis,failure analysis
+R-09,ref,"Ride through the longest shadow pass, 21.6 minutes, with the computer idle and the loop above 20 °C.",Analysis,sim: transient
+R-10,ref,"Launch mass 4.1 t or less, including 10% margin.",Inspection,mass budget
+R-11,ref,"Stow to fit at least 24 satellites in one Starship.",Inspection,layout
+R-12,ref,"Design life 7 years. Radiation dose and upset rates analysed for the computer as flown.",Analysis and test,open item O-03
+R-13,ref,"Carry data over laser links to neighbours and the Starlink network.",Demonstration,open item O-08
+R-14,ref,"Deorbit under thrust at end of life. Decay passively within 5 years if dead.",Analysis,disposal analysis
+R-15,ref,"Hold the radiator within 2° of edge-on to the Sun.",Test,pointing budget
+R-16,ref,"The computer cuts its own power when coolant reaches 45 °C at the board inlet.",Test,firmware test
+P-01,pf,"Reject 55 W through the fin with the module seats at or below 45 °C.",Test,sim: fin2d
+P-02,pf,"Reject 70 W through the fin with the module seats at or below 55 °C.",Test,sim: fin2d
+P-03,pf,"Keep the fin edge-on to the Sun and in the shadow of the bus in normal pointing.",Test,geometry
+P-04,pf,"Measure payload power to 1% and fin temperature at 12 points to 0.5 °C.",Test,calibration
+P-05,pf,"Fit a 16U deployer: 226.3 x 226.3 x 454 mm, with nothing more than 6.5 mm outside the rails when stowed.",Inspection,cad: envelope
+P-06,pf,"Mass 16 kg or less, including 20% margin.",Inspection,parts list
+P-07,pf,"Generate at least 130 W in sunlight at end of life.",Test,sim: pf_power
+P-08,pf,"Run the design-flux case on every orbit of a mid-morning orbit with positive power margin.",Analysis,sim: pf_power
+P-09,pf,"No resonance below 40 Hz when stowed. Survive qualification random vibration.",Test,vibration test
+P-10,pf,"Release the wings and the fin without pyrotechnics. Every release has two independent heaters.",Test,deployment test
+P-11,pf,"Either compute module can carry the experiment alone. Each is protected against latch-up.",Test,proton test
+P-12,pf,"Command and telemetry on UHF, experiment data on S-band, each link with at least 6 dB of margin.",Analysis and test,sim: links
+P-13,pf,"Re-enter within 5 years of the end of the mission with no propulsion. Insert at 525 km or lower.",Analysis,sim: decay
+P-14,pf,"Stay silent and folded for 30 minutes after release from the deployer.",Test,timer test

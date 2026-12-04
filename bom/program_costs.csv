@@ -1,0 +1,11 @@
+id,item,usd_low,usd_high,basis,notes
+K-01,Flight hardware,0,0,from pathfinder_bom.csv,Filled in by sim/run_all.py from the parts list.
+K-02,Engineering model and spares,30000,50000,estimate,"One extra compute module, a developer kit (listed at USD 1999), a structural model and spare fasteners and sensors."
+K-03,Launch to sun-synchronous orbit,350000,350000,published,SpaceX rideshare list price for up to 50 kg. A 16U slot through an integrator needs a quote.
+K-04,Deployer and integration service,40000,80000,estimate,16U deployer hire and mission management. Often bundled by the integrator.
+K-05,Environmental test campaign,60000,120000,estimate,"Vibration, shock, thermal vacuum and radio tests at a commercial test house."
+K-06,Proton test of the compute module,25000,45000,estimate,Beam time and travel for one test campaign on the flight lot.
+K-07,Licence application,30000,30000,published,FCC streamlined small-satellite fee as adopted. Check the current fee schedule.
+K-08,Regulatory and frequency coordination support,20000,40000,estimate,Counsel or a consultant for the filing and the orbital-debris assessment.
+K-09,Ground stations for two years,25000,45000,estimate,"Bought by the minute. Rates start near USD 3 a minute. Two eight-minute passes a day."
+K-10,Insurance and logistics,15000,40000,estimate,"Shipping in a qualified container, export paperwork and third-party liability cover."

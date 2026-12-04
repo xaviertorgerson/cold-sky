@@ -1,0 +1,7 @@
+{
+  "name": "cold-sky-cad",
+  "private": true,
+  "type": "module",
+  "description": "Renders the OpenSCAD parts to STL without a desktop install.",
+  "dependencies": { "openscad-wasm": "0.0.4" }
+}

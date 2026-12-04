@@ -1,0 +1,317 @@
+[
+ {
+  "id": "nvidia-kyber",
+  "title": "NVIDIA launches Vera Rubin NVL72 space computing platform in partnership with SpaceX",
+  "publisher": "NVIDIA newsroom",
+  "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+  "used": "Kyber Galaxy: a space version of the NVL72 rack, about one-third the size, with liquid loops to deployable radiators. Mass, power and price are unpublished."
+ },
+ {
+  "id": "lenovo-nvl72",
+  "title": "Lenovo NVIDIA Vera Rubin NVL72 product guide",
+  "publisher": "Lenovo Press",
+  "url": "https://lenovopress.lenovo.com/lp2527-lenovo-nvidia-vera-rubin-nvl72",
+  "used": "Rack power (187 kW in the efficient mode), liquid-cooled share, 45 \u00b0C coolant inlet, tray masses."
+ },
+ {
+  "id": "spacex-ai1",
+  "title": "SpaceX details its AI1 compute satellite",
+  "publisher": "Tom's Hardware",
+  "url": "https://www.tomshardware.com/uk/tech-industry/spacex-details-its-ai1-compute-satellite",
+  "used": "A flown-design comparison: 160 m2 of radiator for 175 kW average compute. Also the Space Station figure of about 70 kW across 422 m2."
+ },
+ {
+  "id": "spacex-starmind",
+  "title": "SpaceX partners with Nvidia for Starmind AI satellites",
+  "publisher": "Not a Tesla App",
+  "url": "https://www.notateslaapp.com/news/4537/spacex-partners-with-nvidia-for-starmind-ai-satellites",
+  "used": "Solar array output of 250 W per m2 and the AI1 radiator area."
+ },
+ {
+  "id": "google-suncatcher",
+  "title": "Exploring a space-based, scalable AI infrastructure system design",
+  "publisher": "Google Research",
+  "url": "https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/",
+  "used": "Proton test of an AI chip, shielded dose of about 750 rad over five years, and a launch price under $200 per kg by the mid-2030s."
+ },
+ {
+  "id": "ms-49b",
+  "title": "Morgan Stanley: data center costs reach $49 billion per gigawatt",
+  "publisher": "Crypto Briefing",
+  "url": "https://cryptobriefing.com/morgan-stanley-data-center-costs-49b-gigawatt/",
+  "used": "Ground build cost outside the racks, $16 to $19 million per MW, and the projected US power shortfall."
+ },
+ {
+  "id": "epoch-cost",
+  "title": "AI data center cost breakdown",
+  "publisher": "Epoch AI",
+  "url": "https://epoch.ai/data-insights/ai-datacenter-cost-breakdown",
+  "used": "Facility life of 14 years, IT life of 5 years, and running cost per GW."
+ },
+ {
+  "id": "epoch-colossus2",
+  "title": "Colossus 2",
+  "publisher": "Epoch AI data center directory",
+  "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2",
+  "used": "Colossus 2 size, cost and build time."
+ },
+ {
+  "id": "mississippi",
+  "title": "xAI turbine permits and the Southaven site",
+  "publisher": "Mississippi Today",
+  "url": "https://mississippitoday.org/?p=1197998",
+  "used": "On-site gas turbines, permit appeals and lawsuits at Colossus 2."
+ },
+ {
+  "id": "fool-starship",
+  "title": "How much will a SpaceX Starship launch cost?",
+  "publisher": "The Motley Fool",
+  "url": "https://www.fool.com/investing/2026/03/21/how-much-will-a-spacex-starship-launch-cost/",
+  "used": "Starship contract price of $90 million from a customer filing."
+ },
+ {
+  "id": "starlink-econ",
+  "title": "Starlink unit economics 2026",
+  "publisher": "Space Odyssey Hub",
+  "url": "https://spaceodysseyhub.com/articles/starlink-unit-economics-2026",
+  "used": "Analyst model of Starlink V3 build cost, about $450 to $650 per kg."
+ },
+ {
+  "id": "fcc-odc",
+  "title": "SpaceX orbital data center application, public notice DA 26-113",
+  "publisher": "Federal Communications Commission",
+  "url": "https://docs.fcc.gov/public/attachments/DA-26-113A1.txt",
+  "used": "Proposed orbits for compute satellites, including sun-synchronous shells."
+ },
+ {
+  "id": "nse-rideshare",
+  "title": "SpaceX rideshare pricing as of February 2026",
+  "publisher": "New Space Economy",
+  "url": "https://newspaceeconomy.ca/2026/02/27/spacex-rideshare-pricing-as-of-february-2026-what-it-costs-whats-included-and-how-buyers-budget-a-mission/",
+  "used": "$350,000 for up to 50 kg to sun-synchronous orbit, $7,000 per kg beyond that."
+ },
+ {
+  "id": "spaceq-freeze",
+  "title": "SpaceX's rideshare freeze: what it means for the smallsat market",
+  "publisher": "SpaceQ",
+  "url": "https://spaceq.ca/spacexs-rideshare-freeze-what-it-means-for-the-smallsat-market-and-canada/",
+  "used": "Reports that rideshare bookings beyond late 2028 are closed, and prices on other launchers."
+ },
+ {
+  "id": "nsf-twilight",
+  "title": "SpaceX's Twilight rideshare mission launches from Vandenberg",
+  "publisher": "NASASpaceflight",
+  "url": "https://www.nasaspaceflight.com/2026/01/spacexs-twilight-rideshare-mission-vandenberg/",
+  "used": "First rideshare to a dawn-dusk sun-synchronous orbit, 11 January 2026, 40 payloads."
+ },
+ {
+  "id": "fcc-smallsat",
+  "title": "Small satellite and small spacecraft licensing process",
+  "publisher": "Federal Communications Commission",
+  "url": "https://www.fcc.gov/node/260410",
+  "used": "Streamlined licence criteria: ten satellites or fewer, 180 kg or less, below 600 km or with propulsion, six years in orbit at most."
+ },
+ {
+  "id": "wiley-smallsat",
+  "title": "FCC adopts new rules for small satellite licensing",
+  "publisher": "Wiley Rein",
+  "url": "https://www.wiley.law/alert-FCC-Adopts-New-Rules-for-Small-Satellite-Licensing",
+  "used": "The $30,000 application fee adopted with the streamlined process."
+ },
+ {
+  "id": "fcc-5yr",
+  "title": "Mitigation of orbital debris in the new space age: five-year rule",
+  "publisher": "Federal Register",
+  "url": "https://www.federalregister.gov/documents/2024/08/09/2024-17093/space-innovation-mitigation-of-orbital-debris-in-the-new-space-age",
+  "used": "Satellites in low Earth orbit must re-enter within five years of the end of their mission. Compliance required since 29 September 2024."
+ },
+ {
+  "id": "nasa-soa-thermal",
+  "title": "State-of-the-art of small spacecraft technology: thermal control",
+  "publisher": "NASA Small Spacecraft Systems Virtual Institute",
+  "url": "https://nasa.gov/smallsat-institute/sst-soa/thermal-control",
+  "used": "Small-satellite thermal hardware: white paints, straps, flat heat pipes, deployable radiators under test."
+ },
+ {
+  "id": "jetson-industrial",
+  "title": "Step into the future of industrial-grade edge AI with NVIDIA Jetson AGX Orin Industrial",
+  "publisher": "NVIDIA developer blog",
+  "url": "https://developer.nvidia.com/blog/step-into-the-future-of-industrial-grade-edge-ai-with-nvidia-jetson-agx-orin-industrial",
+  "used": "Module power of 15 to 75 W, error-correcting memory, extended temperature range."
+ },
+ {
+  "id": "jetson-faq",
+  "title": "Jetson FAQ",
+  "publisher": "NVIDIA developer",
+  "url": "https://developer.nvidia.com/embedded/faq",
+  "used": "Operating range of -40 to 85 \u00b0C at the thermal transfer plate. Developer kit price."
+ },
+ {
+  "id": "jetson-price",
+  "title": "900-13701-0080-000 price and stock",
+  "publisher": "OEMsTrade",
+  "url": "https://www.oemstrade.com/search/900-13701-0080-000",
+  "used": "Distributor list price of $2,349 for one module."
+ },
+ {
+  "id": "endurosat-store",
+  "title": "CubeSat store",
+  "publisher": "EnduroSat",
+  "url": "https://endurosat.com/cubesat-store/page/4/",
+  "used": "List prices for an S-band transmitter, S-band antenna and UHF antenna."
+ },
+ {
+  "id": "endurosat-16u",
+  "title": "16U CubeSat structure",
+  "publisher": "EnduroSat",
+  "url": "https://www.endurosat.com/products/16u-structure",
+  "used": "16U envelope of 226.3 x 226.3 x 454 mm and a 2.5 kg commercial structure."
+ },
+ {
+  "id": "nanoavionics-rw",
+  "title": "CubeSat reaction wheels",
+  "publisher": "NanoAvionics",
+  "url": "https://nanoavionics.com/cubesat-components/cubesat-reaction-wheels-control-system-satbus-4rw/",
+  "used": "Reaction wheel list price from EUR 4,100, minimum order of four."
+ },
+ {
+  "id": "spaceinventor-16u",
+  "title": "16U satellite",
+  "publisher": "Space Inventor",
+  "url": "https://space-inventor.com/satellites/16u-satellite",
+  "used": "A complete 16U bus listed at EUR 800,000 with up to 200 W of peak payload power."
+ },
+ {
+  "id": "astrofein-16u",
+  "title": "PSL16U CubeSat deployer",
+  "publisher": "Astro- und Feinwerktechnik Adlershof",
+  "url": "https://www.astrofein.com/cubesat-deployer/cubesat-deployer-16u/",
+  "used": "A 16U deployer with a 28 kg satellite limit."
+ },
+ {
+  "id": "exolaunch-exopod",
+  "title": "EXOpod Nova CubeSat deployer",
+  "publisher": "Exolaunch",
+  "url": "https://www.exolaunch.com/exopod",
+  "used": "16U deployer with extra room for parts outside the rails."
+ },
+ {
+  "id": "payload-gsaas",
+  "title": "Impact of in-space relay networks on ground station as a service",
+  "publisher": "Payload",
+  "url": "https://payloadspace.com/?p=19770",
+  "used": "Ground station time is sold by the minute, from about $3 a minute."
+ },
+ {
+  "id": "starcloud-1",
+  "title": "Nvidia's H100 GPU heads to orbit",
+  "publisher": "IEEE Spectrum",
+  "url": "https://spectrum.ieee.org/nvidia-h100-space",
+  "used": "Starcloud-1: a 60 kg satellite that flew a data-center GPU in November 2025."
+ },
+ {
+  "id": "satgus",
+  "title": "SAT GUS mission",
+  "publisher": "Tyvak International",
+  "url": "https://tyvak.eu/missions/satgus/",
+  "used": "Mark Rober's 12U satellite: launch date, orbit, builder."
+ },
+ {
+  "id": "satgus-cost",
+  "title": "You can get a free selfie in space thanks to Mark Rober's $5M satellite",
+  "publisher": "PetaPixel",
+  "url": "https://petapixel.com/2025/05/27/you-can-get-a-free-selfie-in-space-thanks-to-mark-robers-5m-satellite",
+  "used": "SAT GUS cost and schedule."
+ },
+ {
+  "id": "rober-videos",
+  "title": "SAT GUS videos: how to build a satellite, and the launch and commissioning",
+  "publisher": "Mark Rober, CrunchLabs (YouTube)",
+  "url": "",
+  "used": "The six-step build sequence, the four hazards of space, and the commissioning story retold on the background page."
+ },
+ {
+  "id": "az93",
+  "title": "AZ-93 white thermal control paint: material guide",
+  "publisher": "Modus Advanced",
+  "url": "https://www.modusadvanced.com/resources/blog/az-93-white-thermal-control-paint",
+  "used": "Solar absorptance 0.15 \u00b1 0.02 and emittance 0.91 \u00b1 0.02."
+ },
+ {
+  "id": "misse",
+  "title": "Thermal control coatings on the MISSE flight experiments",
+  "publisher": "NASA Technical Reports Server",
+  "url": "https://ntrs.nasa.gov/api/citations/20080031037/downloads/20080031037.pdf",
+  "used": "Zinc-oxide white coatings changed little after years in orbit."
+ },
+ {
+  "id": "handbook",
+  "title": "Spacecraft Thermal Control Handbook, chapter 19: thermal margins",
+  "publisher": "The Aerospace Press (D. Gilmore, ed.)",
+  "url": "",
+  "used": "Common practice of 25% heat-load margin for actively controlled systems. Taken from an excerpt; the chapter itself was not read."
+ },
+ {
+  "id": "vallado",
+  "title": "Fundamentals of Astrodynamics and Applications, table 8-4",
+  "publisher": "D. Vallado",
+  "url": "",
+  "used": "Exponential atmosphere model used for drag and orbit decay."
+ },
+ {
+  "id": "gevs",
+  "title": "General Environmental Verification Standard, GSFC-STD-7000",
+  "publisher": "NASA Goddard Space Flight Center",
+  "url": "",
+  "used": "Random vibration qualification level used in the structural estimate."
+ },
+ {
+  "id": "geekwire-s1",
+  "title": "SpaceX is churning out 70 Starlink satellites a week in Redmond",
+  "publisher": "GeekWire",
+  "url": "https://www.geekwire.com/2026/spacex-is-churning-out-70-starlink-satellites-a-week-in-redmond-and-other-tidbits-from-its-ipo-filing/",
+  "used": "Starlink output of about 70 satellites a week, roughly 3,640 a year, from SpaceX's IPO filing."
+ },
+ {
+  "id": "quilty",
+  "title": "Analyst: SpaceX making 340 satellites per month",
+  "publisher": "Advanced Television",
+  "url": "https://www.advanced-television.com/2026/04/13/analyst-spacex-making-340-satellites-per-month/",
+  "used": "Quilty Space estimate of more than 4,000 Starlink satellites a year, up from 2,880 in 2024."
+ },
+ {
+  "id": "suncatcher-proto",
+  "title": "Our Project Suncatcher prototype satellite is in orbit",
+  "publisher": "Google",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype/",
+  "used": "Google's prototype, built with Planet, launched on Transporter-18 on 1 October 2026."
+ },
+ {
+  "id": "suncatcher-gcn",
+  "title": "Google's Project Suncatcher puts four AI chips into orbit",
+  "publisher": "GCN",
+  "url": "https://gcn.com/google-project-suncatcher-puts-four-chips/22176/",
+  "used": "Four TPUs and solar panels of about 1 kW on the prototype."
+ },
+ {
+  "id": "suncatcher-tc",
+  "title": "Google's first data center satellite is online",
+  "publisher": "TechCrunch",
+  "url": "https://techcrunch.com/2026/10/30/googles-first-data-center-satellite-is-online-and-writing-poetry/",
+  "used": "The prototype can run one TPU at a time, for about 20 minutes."
+ },
+ {
+  "id": "starcloud-2",
+  "title": "Starcloud's path to 88,000 computing satellites",
+  "publisher": "SpaceNews interview, via ISS Tracker",
+  "url": "https://isstracker.pl/en/news/sciezka-starclouds-do-88-000-satelitow-obliczeniowych,62yw3V",
+  "used": "Starcloud-2 announced as an 8 kW spacecraft."
+ },
+ {
+  "id": "opb-2028",
+  "title": "Google launches Project Suncatcher, a step towards AI data centers in space",
+  "publisher": "OPB / NPR",
+  "url": "https://www.opb.org/article/2026/10/01/google-launches-project-suncatcher-a-step-towards-ai-data-centers-in-space/",
+  "used": "SpaceX expects to start deploying orbital AI compute satellites as early as 2028."
+ }
+]
